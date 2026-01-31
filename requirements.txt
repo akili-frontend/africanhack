@@ -1,0 +1,24 @@
+# Africa Commerce Platform - Dependencies
+
+# FastAPI framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Africa's Talking SDK
+africastalking>=1.2.5
+
+# OpenAI for chatbot
+openai>=1.12.0
+
+# Pydantic for data validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# HTTP client (for webhooks)
+httpx>=0.26.0
+
+# Form data parsing
+python-multipart>=0.0.6
